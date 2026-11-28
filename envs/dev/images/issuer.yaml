@@ -1,0 +1,5 @@
+# SEED on main (envs/dev/images/README.md). The live copy is on branch deploy/dev-images, written only by Image Updater.
+# "none" until phase 2 publishes a signed image with a 40-hex tag (ADR-011 D-K3).
+image:
+  repository: ghcr.io/techrunchsolutions/tcb-assertion-issuer-dev
+  tag: 1068b1d75b16b982058a39298468e27dca0f6022
