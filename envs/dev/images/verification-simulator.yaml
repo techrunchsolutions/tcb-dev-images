@@ -2,4 +2,4 @@
 # Added there once by the owner, as one commit holding this file only (INT-01; tcb-infra PR body).
 image:
   repository: ghcr.io/techrunchsolutions/tcb-verification-adapter-simulator
-  tag: none
+  tag: d69d8e1b8749b1391b4cda6294a560ac653d1dff
