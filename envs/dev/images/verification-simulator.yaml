@@ -1,0 +1,5 @@
+# SEED (envs/dev/images/README.md). The live copy is in repo tcb-dev-images, written only by Image Updater.
+# Added there once by the owner, as one commit holding this file only (INT-01; tcb-infra PR body).
+image:
+  repository: ghcr.io/techrunchsolutions/tcb-verification-adapter-simulator
+  tag: none
