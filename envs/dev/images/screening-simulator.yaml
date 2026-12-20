@@ -2,4 +2,4 @@
 # Added there once by the owner, as one commit holding this file only (INT-05; tcb-infra PR body).
 image:
   repository: ghcr.io/techrunchsolutions/tcb-screening-adapter-simulator
-  tag: none
+  tag: 2673a3eca28f793d5ee58e4d17f5c08ea4ed6cbe
