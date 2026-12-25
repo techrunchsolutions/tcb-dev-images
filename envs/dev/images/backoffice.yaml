@@ -2,4 +2,4 @@
 # Added there once by the owner, as one commit holding this file only (GOV-07; tcb-infra PR body).
 image:
   repository: ghcr.io/techrunchsolutions/tcb-backoffice-web
-  tag: b2c545136113f79d727f38046f024348d396b941
+  tag: 771ec096a04f2898ab27870dcd5fd12c311c3c46
