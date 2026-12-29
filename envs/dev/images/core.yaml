@@ -2,4 +2,4 @@
 # "none" until phase 2 publishes a signed image with a 40-hex tag (ADR-011 D-K3).
 image:
   repository: ghcr.io/techrunchsolutions/tcb-core
-  tag: 5966f51806eaff2d709fb754217eccb0ff41d333
+  tag: 5da8e9466188838b1d014091ee7cfb20e4d92fdf
